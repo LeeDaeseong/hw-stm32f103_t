@@ -7948,7 +7948,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "0501_header_socket:PinSocket_1x05_P2.54mm_Vertical"
+		(property "Footprint" "0501_header_socket:pinsocket_1x05_p2.54mm_vertical"
 			(at 241.3 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -8810,7 +8810,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "0601_crystal_oscillator:SX-1"
+		(property "Footprint" "0601_crystal_oscillator:sx-1"
 			(at 247.65 88.9 0)
 			(hide yes)
 			(show_name no)
