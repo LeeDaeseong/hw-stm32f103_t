@@ -2465,12 +2465,6 @@
 		(uuid "170d887f-d774-44ab-bda0-285b6346e87b")
 	)
 	(junction
-		(at 193.04 30.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "42d14682-cb82-4986-9f7c-b7ad98944317")
-	)
-	(junction
 		(at 195.58 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2487,12 +2481,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c2545de7-143d-487e-9ef5-6b80aa9ce293")
-	)
-	(junction
-		(at 200.66 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d8b6b2ef-eb0d-4f59-9b1c-740ba5aef6cb")
 	)
 	(junction
 		(at 101.6 132.08)
@@ -2776,16 +2764,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 30.48) (xy 193.04 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5885047f-72f1-4076-b04a-1722ca4894c6")
-	)
-	(wire
-		(pts
 			(xy 68.58 142.24) (xy 81.28 142.24)
 		)
 		(stroke
@@ -3003,16 +2981,6 @@
 			(type default)
 		)
 		(uuid "9aec90ff-3fdc-4e9b-af24-2b57d841a2cf")
-	)
-	(wire
-		(pts
-			(xy 198.12 35.56) (xy 200.66 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d304efe-bfe4-4559-9951-059bd872bfef")
 	)
 	(wire
 		(pts
@@ -3672,107 +3640,6 @@
 		)
 	)
 	(symbol
-		(lib_id "0103_resistor:R")
-		(at 195.58 35.56 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0fe7e6ec-b8cb-488d-92fa-ef25b0204eb8")
-		(property "Reference" "R32"
-			(at 195.58 33.782 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1kΩ(2012)"
-			(at 195.58 37.592 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "0103_resistor:r_0805_2012_smd"
-			(at 195.58 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 195.58 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "제조사" ""
-			(at 195.58 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "개정" "R.260805.01"
-			(at 195.58 25.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ebe27d19-d31b-4d2d-8f04-42efdfce7f96")
-		)
-		(pin "1"
-			(uuid "9ed23d5e-38df-41c1-8bf3-130e6f154163")
-		)
-		(instances
-			(project "stm32f103_t"
-				(path "/85c6611a-7c24-4cf6-98b3-fc639d9f6ec5"
-					(reference "R32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "0000_kicad:GND")
 		(at 200.66 50.8 0)
 		(unit 1)
@@ -4037,7 +3904,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "0000_kicad:MountingHole_3.2mm_M3_DIN965_Pad"
+		(property "Footprint" ""
 			(at 215.9 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -4242,7 +4109,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "0000_kicad:MountingHole_3.2mm_M3_DIN965_Pad"
+		(property "Footprint" ""
 			(at 215.9 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5235,7 +5102,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "0000_kicad:MountingHole_3.2mm_M3_DIN965_Pad"
+		(property "Footprint" ""
 			(at 215.9 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -5518,7 +5385,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "0000_kicad:MountingHole_3.2mm_M3_DIN965_Pad"
+		(property "Footprint" ""
 			(at 215.9 137.16 0)
 			(hide yes)
 			(show_name no)
